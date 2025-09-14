@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/polynoti-calendar/static/css/main.c4226cb9.css",
+    "main.js": "/polynoti-calendar/static/js/main.63b27e43.js",
+    "static/js/453.1beacb05.chunk.js": "/polynoti-calendar/static/js/453.1beacb05.chunk.js",
+    "index.html": "/polynoti-calendar/index.html",
+    "main.c4226cb9.css.map": "/polynoti-calendar/static/css/main.c4226cb9.css.map",
+    "main.63b27e43.js.map": "/polynoti-calendar/static/js/main.63b27e43.js.map",
+    "453.1beacb05.chunk.js.map": "/polynoti-calendar/static/js/453.1beacb05.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4226cb9.css",
+    "static/js/main.63b27e43.js"
+  ]
+}
